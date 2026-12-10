@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866d4e97b3219ee428b2c80cb314be61, type: 3}
+  m_Name: Fragenkatalog
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionSet
+  setName: Allgemeinwissen
+  questions:
+  - {fileID: 11400000, guid: 7f2d2408d04f97b4d93aea94bcac57bc, type: 2}
+  - {fileID: 11400000, guid: 1636bb8244b5a6e4ba1668b31032eae6, type: 2}
+  - {fileID: 11400000, guid: 033a2a500d7c7ad44baac79fe5a8a602, type: 2}
+  - {fileID: 11400000, guid: 708f213c365e4184a96e9df659d5ff5a, type: 2}
+  - {fileID: 11400000, guid: bef9d124298a56f4c9f7a378f86cb14c, type: 2}
+  - {fileID: 11400000, guid: 3e8304aa080b0184ba1190dd98ec3535, type: 2}
+  - {fileID: 11400000, guid: 10ba7eb628d29d247ad95b7b8f42f157, type: 2}
+  - {fileID: 11400000, guid: 88ed33d7935e6bf46a7a015b7d271cbe, type: 2}
+  - {fileID: 11400000, guid: dfe138e05b2d9c348b1badc50cd787cd, type: 2}
+  - {fileID: 11400000, guid: d9c5d9c966f8b8e4d8dc64d13a78d039, type: 2}

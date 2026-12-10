@@ -1,0 +1,141 @@
+{
+    "version": 1,
+    "name": "MyActionMap",
+    "maps": [
+        {
+            "name": "QuizzMap",
+            "id": "7cdcbc64-625e-4590-bf32-08bd1a3cfd24",
+            "actions": [
+                {
+                    "name": "Player1OptionA",
+                    "type": "Button",
+                    "id": "9e58ac73-e3a9-4951-bf3e-9a0574054e94",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Player1OptionB",
+                    "type": "Button",
+                    "id": "76f08543-733c-455b-ba9b-3193ba20707e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Player1OptionC",
+                    "type": "Button",
+                    "id": "e43386f4-536e-4d14-b36e-8a6ac84f7a86",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Player2OptionA",
+                    "type": "Button",
+                    "id": "f68bb531-5968-4712-bdf7-485f30bf0372",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Player2OptionB",
+                    "type": "Button",
+                    "id": "3d7f3d68-6ddb-4778-b39a-309d1ff97baf",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Player2OptionC",
+                    "type": "Button",
+                    "id": "38e5e058-0903-4b19-bea9-e13a930ba3d9",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "5b71d662-201a-40ec-955d-134d9fc6aa67",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Player1OptionA",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "95ff2414-0dfe-4a6a-b03e-e31e06fbe455",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Player1OptionB",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dacb9514-9f73-41ac-8a18-a0dfb5c35d33",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Player1OptionC",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f61e1e10-9cb0-490d-95c6-3ce4a0508e9a",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Player2OptionA",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c0cef50a-63e7-46d8-8690-4f9ba54deb7e",
+                    "path": "<Keyboard>/b",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Player2OptionB",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "de8f69fd-8b4e-4eb2-b4e5-a0021f33bd2c",
+                    "path": "<Keyboard>/c",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Player2OptionC",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
